@@ -1,0 +1,24 @@
+# 프로젝트마다 다시 만드는 Python 환경
+.venv/
+
+# Python 실행 및 테스트 중 생성되는 파일
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# API 키 등 로컬 환경 설정
+.env
+.env.*
+!.env.example
+
+# 원본 음성과 생성 데이터
+data/
+*.wav
+*.flac
+*.mp3
+*.m4a
+
+# macOS에서 생성되는 파일
+.DS_Store
